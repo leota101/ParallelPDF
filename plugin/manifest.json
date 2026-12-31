@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "双页译读 · Parallel PDF",
+  "version": "0.8.0",
+  "description": "英文学术 PDF 左右对照翻译，支持多种 API 和本机 OCR。适用于 Windows x64 和 Apple 芯片 Mac。",
+  "author": "leota101",
+  "homepage_url": "https://github.com/leota101/ParallelPDF",
+  "applications": {
+    "zotero": {
+      "id": "parallelpdf@local.invalid",
+      "strict_min_version": "10.0",
+      "strict_max_version": "10.*",
+      "update_url": "https://github.com/leota101/ParallelPDF/releases/latest/download/updates.json"
+    }
+  }
+}

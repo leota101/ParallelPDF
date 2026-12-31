@@ -1,0 +1,58 @@
+{
+  "NotoSansSC.ttf": {
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "url": "https://raw.githubusercontent.com/google/fonts/a85815a42757630ce188fdad368c2dfc444d4773/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf"
+  },
+  "OFL.txt": {
+    "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "url": "https://raw.githubusercontent.com/google/fonts/a85815a42757630ce188fdad368c2dfc444d4773/ofl/notosanssc/OFL.txt"
+  },
+  "fonttools-4.69.1-py3-none-any.whl": {
+    "sha256": "20e9dfac71694d9eeae48bb53c877bdf43b914794d69a769940728a1929cc835",
+    "url": "https://files.pythonhosted.org/packages/43/ef/3575cacafe63d7d78b639e815bb3637cd0a66c6365efc5aed636a92cdb12/fonttools-4.69.1-py3-none-any.whl"
+  },
+  "pypdf-7.4.2-py3-none-any.whl": {
+    "sha256": "50c057d2928b337757944aff50d9da4f72666381f9f94f3684f490f1380bd3f7",
+    "url": "https://files.pythonhosted.org/packages/22/9e/d1dfa9f3fe72390050fff365c34137aab93f9d46771046fdd33ba0281ada/pypdf-7.4.2-py3-none-any.whl"
+  },
+  "pypdfium2-5.16.1-py3-none-win_amd64.whl": {
+    "sha256": "90e3484ee3eec10daddf2d1509e7d7bd06e845437b76941e870720633df13391",
+    "url": "https://files.pythonhosted.org/packages/27/50/73023b28115d518e2e6a5b8f55e597bc6f64302bedc0fb80abb90fbe2e1c/pypdfium2-5.16.1-py3-none-win_amd64.whl"
+  },
+  "python.zip": {
+    "sha256": "52b9775fe08eb7344068fb2ea161482cd78fdccbbe921603271cd60aaaec5964",
+    "url": "https://www.python.org/ftp/python/3.14.11/python-3.14.11-embed-amd64.zip"
+  },
+  "typing_extensions-4.16.0-py3-none-any.whl": {
+    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl"
+  },
+  "winrt_runtime-4.2.1-cp314-cp314-win_amd64.whl": {
+    "sha256": "a098bbf9aa226427213cb65c2271a7973ea6e630acba191cbda5ade48be74caa",
+    "url": "https://files.pythonhosted.org/packages/55/fb/02c67fcd9665b043080fc1054bda75135a3f6b578eb1c1510f56577beba0/winrt_runtime-4.2.1-cp314-cp314-win_amd64.whl"
+  },
+  "winrt_windows_foundation-4!10.0.28000.3231-py3-none-any.whl": {
+    "sha256": "6ea26d3eba0a2ca7652f7aabb86d4d6887506a5ea2daad9c5784ee0359d4097d",
+    "url": "https://files.pythonhosted.org/packages/6e/f9/05a17b5add977507d97d6ef48094268f9616743faafef00927f57249e6b4/winrt_windows_foundation-4!10.0.28000.3231-py3-none-any.whl"
+  },
+  "winrt_windows_foundation_collections-4!10.0.28000.3231-py3-none-any.whl": {
+    "sha256": "a4bf6ec4f714c7feb00edb2bb3bd04231828eb81ae7a21ae50c19e3ad703f5a7",
+    "url": "https://files.pythonhosted.org/packages/d3/9f/457101c97918b7569fc202e776a2ec82b678d2c06f06b48d6dc2b57fb68a/winrt_windows_foundation_collections-4!10.0.28000.3231-py3-none-any.whl"
+  },
+  "winrt_windows_globalization-4!10.0.28000.3231-py3-none-any.whl": {
+    "sha256": "7d88ababfc80f19bb12010b4713bbe828f23962601d45f7b7d5fea88894b10bc",
+    "url": "https://files.pythonhosted.org/packages/33/88/1d966bf8ad4a6065896713d8be4698d41411ca4db9c10566e9e7d3483fc0/winrt_windows_globalization-4!10.0.28000.3231-py3-none-any.whl"
+  },
+  "winrt_windows_graphics_imaging-4!10.0.28000.3231-py3-none-any.whl": {
+    "sha256": "302b8568c3b0a390754a5bc2c9d98f41173014833330d858da354181cf6ec0dd",
+    "url": "https://files.pythonhosted.org/packages/f2/3c/da3bb992d8c4c17697c9a6884fab8fcad947e4ee9c294b02f500771a4077/winrt_windows_graphics_imaging-4!10.0.28000.3231-py3-none-any.whl"
+  },
+  "winrt_windows_media_ocr-4!10.0.28000.3231-py3-none-any.whl": {
+    "sha256": "a67c8587f9537f81a6f32e96bf2d16c4fe4905a975f3ebe49f18ac72e60f1766",
+    "url": "https://files.pythonhosted.org/packages/8a/51/7dd0e3d60150f4f3c5d05b1a3ec708af092526d730f5242f445cbe127a12/winrt_windows_media_ocr-4!10.0.28000.3231-py3-none-any.whl"
+  },
+  "winrt_windows_storage_streams-4!10.0.28000.3231-py3-none-any.whl": {
+    "sha256": "b6ac387a83520ee3c4f27ee728612c108751fcbeaa1af7cddc75e786ec8fe7c3",
+    "url": "https://files.pythonhosted.org/packages/0d/b3/28db333a97719943051dfd3fab36867ef63ba960b3ee39170d60d99bc502/winrt_windows_storage_streams-4!10.0.28000.3231-py3-none-any.whl"
+  }
+}
